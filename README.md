@@ -15,10 +15,3 @@
 - Contributed to the development of Astra International digital products: <a href="https://www.seva.id/" target="_blank">Seva.id</a>, CariParkir, and Movic.
 
 ---
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=calvintorsaGit&show_icons=true&theme=visual_studio_dark&include_all_commits=true&count_private=true" alt="Calvin's GitHub stats" />
-  <img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=calvintorsaGit&layout=compact&theme=visual_studio_dark&hide_border=false" alt="Calvin's Top Langs" />
-</p>
